@@ -1,0 +1,8 @@
+{"route":"/health","status":200,"duration_ms":8}
+{"route":"/items","status":200,"duration_ms":41}
+{"route":"/items/{id}","status":200,"duration_ms":88}
+{"route":"/items/{id}","status":404,"duration_ms":44}
+{"route":"/checkout","status":201,"duration_ms":179}
+{"route":"/checkout","status":201,"duration_ms":320}
+{"route":"/checkout","status":503,"duration_ms":702}
+{"route":"/checkout","status":201,"duration_ms":116}
